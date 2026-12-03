@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice roll</title>
+    <style>
+       img{
+        display: block;
+       }
+
+    </style>
+</head>
+<body>
+    <img id="dice" alt="" src="/static/dice.png" height="300" width="300">
+    <button onclick="randomNum()">Roll</button>
+    <script>
+        const randomNum = function(){
+            const num = Math.ceil(6 * Math.random());
+            dice.src = `/static/${num}.png`
+        }
+
+
+    </script>
+</body>
+</html>
